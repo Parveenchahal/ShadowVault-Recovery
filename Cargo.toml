@@ -1,0 +1,11 @@
+﻿[package]
+name = "hello_rust"
+version = "0.2.0"
+edition = "2024"
+
+[dependencies]
+aes-gcm = "0.11.1"
+flate2 = "1.1.11"
+sha2 = "0.11.3"
+chrono = "0.4.46"
+notify = "6.1"

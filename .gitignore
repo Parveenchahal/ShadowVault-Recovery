@@ -1,0 +1,36 @@
+# Sensitive keys, admin tools & vault data
+SHADOW_MASTER_KEY*
+admin_tools/
+*.vhdx
+*.vhd
+*.env
+*.key
+*.pem
+LocalVault/
+
+# Binaries & Rust build files
+*.exe
+target/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Installer & build outputs
+installer_output/
+Output/
+build/
+dist/
+
+# Test, backup & temp files
+*backup*
+*tempCodeRunnerFile*
+sample_test*
+mount_vhd.txt
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
